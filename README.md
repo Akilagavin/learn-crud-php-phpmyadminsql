@@ -2,7 +2,7 @@ Simple PHP MySQL CRUD Tutorial 🚀
 
 This repository contains the source code for a Simple CRUD (Create, Read, Update, Delete) application built with PHP and MySQL. This project was created as a coding tutorial for my YouTube channel.
 
-📺 Watch the Full Tutorial here: My Coding Channel
+📺 Watch the Full Tutorial here: (https://www.youtube.com/channel/UChJzpsLZBI4B1Vws3JT5BXg)
 🛠️ Features
 
     Create: Add new items to the database using the HTTP POST method.
